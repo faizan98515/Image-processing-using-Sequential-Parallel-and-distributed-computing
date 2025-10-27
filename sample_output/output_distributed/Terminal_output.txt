@@ -1,0 +1,5 @@
+Output:
+Node 1 processed 47 images in 0.13s
+Node 2 processed 47 images in 0.12s
+Total distributed time: 0.61s
+Efficiency: 0.38x over sequential

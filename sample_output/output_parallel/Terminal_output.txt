@@ -1,0 +1,23 @@
+Output:
+
+Starting Parallel Processing...
+
+Running with 1 workers...
+Time with 1 workers: 0.59 seconds
+
+Running with 2 workers...
+Time with 2 workers: 0.68 seconds
+
+Running with 4 workers...
+Time with 4 workers: 1.15 seconds
+
+Running with 8 workers...
+Time with 8 workers: 1.31 seconds
+
+
+Workers | Time (s) | Speedup
+--------|----------|--------
+1       | 0.59    | 1.00x
+2       | 0.68    | 0.87x
+4       | 1.15    | 0.52x
+8       | 1.31    | 0.45x
